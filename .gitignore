@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out/
+
+# Environment secrets (local overrides)
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor dirs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Hermes session artifacts
+.hermes/sessions/
+*.log
+
+# Electron crash reports
+crashpad/
+apps/terminal-portal-legacy/

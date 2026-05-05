@@ -1,0 +1,91 @@
+.mission-control {
+  position: fixed;
+  inset: 0;
+  background: var(--term-overlay);
+  z-index: 200000;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 40px;
+  max-width: 100%;
+
+  &__card {
+    background: var(--term-bg-panel);
+    border: 1px solid var(--term-border);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+
+    &--selected { border: 2px solid var(--term-accent); }
+    &--minimized { opacity: 0.5; }
+    &--new {
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+  }
+
+  &__card-header {
+    height: 24px;
+    background: var(--term-bg-overlay);
+    border-top: 2px solid var(--term-accent);
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    font-size: 10px;
+    color: var(--term-text-muted);
+    gap: 4px;
+  }
+
+  &__card-id {
+    color: var(--term-text-dim);
+    font-weight: 700;
+  }
+
+  &__card-name {
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--term-text);
+  }
+
+  &__card-body {
+    flex: 1;
+    background: var(--term-bg-panel);
+    padding: 8px;
+    font-size: 9px;
+    color: var(--term-text-dim);
+  }
+
+  &__card-z {
+    position: absolute;
+    bottom: 4px;
+    right: 6px;
+    font-size: 9px;
+    color: var(--term-text-dim);
+  }
+
+  &__card-plus {
+    font-size: 24px;
+    color: var(--term-text-dim);
+  }
+
+  &__card-new-label {
+    font-size: 10px;
+    color: var(--term-text-dim);
+  }
+
+  &__footer {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 11px;
+    color: var(--term-text-dim);
+    font-family: var(--term-font-mono);
+  }
+}

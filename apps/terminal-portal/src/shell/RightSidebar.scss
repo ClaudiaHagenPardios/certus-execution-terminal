@@ -1,0 +1,58 @@
+.right-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #000000;
+  border-left: 1px solid #333333;
+  width: 44px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 4px 0;
+  gap: 2px;
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    width: 100%;
+  }
+
+  &__btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 2px 0;
+    background: transparent;
+    border: 1px solid transparent;
+    color: #666666;
+    cursor: pointer;
+    border-radius: 3px;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: #444444;
+      color: #ffffff;
+    }
+  }
+
+  &__btn-icon {
+    font-size: 14px;
+    line-height: 1;
+    color: inherit;
+  }
+
+  &__btn-label {
+    font-size: 7px;
+    font-family: var(--term-font-mono);
+    letter-spacing: 0.05em;
+    font-weight: 600;
+    margin-top: 2px;
+    color: inherit;
+    text-transform: uppercase;
+  }
+}

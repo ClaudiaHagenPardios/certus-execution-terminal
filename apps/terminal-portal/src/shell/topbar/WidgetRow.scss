@@ -1,0 +1,18 @@
+.widget-row {
+  display: flex; align-items: center; gap: 0; user-select: none; font-family: inherit; padding: 0 4px;
+
+  &--system {
+    border-bottom: 1px solid var(--term-border);
+    font-size: 11px;
+    color: var(--term-text);
+  }
+
+  &--context {
+    border-bottom: 1px solid var(--term-border);
+    font-size: 12px; font-weight: 700;
+    color: var(--term-text);
+    letter-spacing: 0.3px; -webkit-font-smoothing: antialiased;
+    > * + * { border-left: 1px solid var(--term-border); padding-left: 10px; }
+    > * { padding: 0 10px; }
+  }
+}

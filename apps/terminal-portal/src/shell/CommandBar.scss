@@ -1,0 +1,66 @@
+.command-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 300px;
+  height: 22px;
+  background: var(--term-bg-root);
+  border: 1px solid var(--term-border);
+  padding: 0 8px;
+
+  &:focus-within { border-color: var(--term-border-act); }
+
+  &__prefix {
+    color: var(--term-text-muted);
+    font-size: 11px;
+    font-weight: 600;
+    margin-right: 6px;
+    user-select: none;
+  }
+
+  &__input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--term-text);
+    font-family: var(--term-font-mono);
+    font-size: 12px;
+    padding: 0;
+    &::placeholder { color: var(--term-text-dim); }
+  }
+
+  &__suggestions {
+    position: absolute;
+    top: 100%;
+    left: -1px;
+    right: -1px;
+    background: var(--term-bg-elevated);
+    border: 1px solid var(--term-border);
+    border-top: none;
+    z-index: 1000;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+
+  &__suggestion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 5px 10px;
+    border: none;
+    background: transparent;
+    color: var(--term-text);
+    font-family: var(--term-font-mono);
+    font-size: 12px;
+    cursor: pointer;
+    text-align: left;
+
+    &:hover { background: var(--term-bg-hover); }
+    &-icon { width: 18px; text-align: center; color: var(--term-accent); }
+    &-name { flex: 1; }
+    &-cmd { color: var(--term-text-dim); font-size: 11px; }
+  }
+}
